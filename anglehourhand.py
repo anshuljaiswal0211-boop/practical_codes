@@ -1,5 +1,0 @@
-H=int(input("enter hour:"))
-M=int(input("enter minute:"))
-S=int(input("enter second:"))
-angle=(H*30+M*0.5+S*1/120)
-print(f"angle of hour hand is {angle}")
