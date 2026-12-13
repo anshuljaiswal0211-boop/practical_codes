@@ -1,0 +1,5 @@
+print("my name is anshul")
+print("college name : VIT")
+print("roll no : 139")
+print("Branch : CS-AI")
+print("batch : 2")
